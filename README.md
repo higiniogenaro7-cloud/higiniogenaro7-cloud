@@ -21,17 +21,6 @@ I care about clean code and clear contracts: **MVC**, **Clean Architecture**, **
 
 ---
 
-## 🚀 Selected work
-
-### Animated Profile README · Personal project
-
-Designed and hand-coded the animated header and skill map of this profile using **pure SVG and CSS keyframes**: terminal-style typewriter effect, orbital motion, glow effects and `prefers-reduced-motion` support, without external animation libraries.
-
-**Stack:** SVG · CSS · GitHub Markdown  
-**Code:** [View repository](https://github.com/higiniogenaro7-cloud/higiniogenaro7-cloud)
-
----
-
 ## 🛠️ Stack
 
 | Area | Technologies |
@@ -104,15 +93,6 @@ _Made with ☕, `git push` and a little creativity._
 Soy **Genaro Segura Calvo**, **desarrollador Full Stack enfocado en backend**, ubicado en **Heredia, Costa Rica (UTC-6)**. Mi stack principal es **Java / Spring Boot**; también trabajo con **PHP / Laravel** y **.NET / C#**, y en el frontend con **React** y **Astro**.
 
 Me importan el código limpio y los contratos claros: **MVC**, **Clean Architecture**, **microservicios** y **API REST** fáciles de consumir. Actualmente estoy abierto a **roles de backend o full stack** donde pueda aportar y seguir creciendo.
-
-## 🚀 Trabajo destacado
-
-### README de perfil animado · Proyecto personal
-
-Diseñé y programé a mano el header animado y el mapa de habilidades de este perfil usando **SVG puro y animaciones CSS**: efecto de escritura tipo terminal, movimiento orbital, efectos de brillo y soporte para `prefers-reduced-motion`, sin librerías externas de animación.
-
-**Stack:** SVG · CSS · GitHub Markdown  
-**Código:** [Ver repositorio](https://github.com/higiniogenaro7-cloud/higiniogenaro7-cloud)
 
 ## 🛠️ Stack
 
