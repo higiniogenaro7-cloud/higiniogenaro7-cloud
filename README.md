@@ -1,104 +1,143 @@
 <div align="center">
 
-<img src="assets/Perfil-Github.svg" alt="Perfil de Genaro Segura Calvo — terminal animada con nombre, rol, stack y estado" width="820" />
+<img src="assets/Perfil-Github.svg" alt="Genaro Segura Calvo — animated terminal with name, role, stack and status" width="820" />
 
 
-### _"Construyo sistemas que compilan, escalan y cuentan una historia."_
+### _"I build systems that compile, scale and tell a story."_
 
-![Perfil](https://img.shields.io/badge/Desarrollador-Software-2ea44f?style=for-the-badge)
-![Ubicación](https://img.shields.io/badge/GitHub-higiniogenaro7--cloud-181717?style=for-the-badge&logo=github&logoColor=white)
-![Estado](https://img.shields.io/badge/Estado-Abierto%20a%20colaborar-ff69b4?style=for-the-badge)
-
-[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
-[![Astro](https://img.shields.io/badge/Astro-BC52FE?style=for-the-badge&logo=astro&logoColor=white)](https://astro.build)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/es/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/es/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
-[![Java](https://img.shields.io/badge/Java%20%2F%20Spring%20Boot-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://spring.io/projects/spring-boot)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com)
-[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
-[![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://dotnet.microsoft.com)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
+![Open to](https://img.shields.io/badge/Open%20to-Backend%20%2F%20Full%20Stack-ff69b4?style=for-the-badge)
+![Location](https://img.shields.io/badge/Location-Heredia%2C%20Costa%20Rica-2ea44f?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Higinio%20Calvo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/higinio-calvo-a7aab9307/)
 
 </div>
 
 ---
 
-## 🧬 Quién soy
+## 👋 Who I am
 
-Soy **Genaro Segura Calvo**, desarrollador de software con una debilidad por el código limpio,
-los buenos commits y las ideas que pasan de la cabeza al contenedor sin perder el sentido.
-Trabajo con **MVC**, **Clean Architecture**, **microservicios** y **API REST**; me muevo entre
-**PHP/Laravel**, **Java/Spring Boot** y **.NET/C#**, con **React** y **Astro** en el frontend,
-**Docker** como herramienta de viaje y **Git/GitHub** como diario de cada viaje.
+I'm **Genaro Segura Calvo**, a **backend-focused Full Stack Developer** based in **Heredia, Costa Rica (UTC-6)**. My primary stack is **Java / Spring Boot**; I also build with **PHP / Laravel** and **.NET / C#**, and I work on the frontend with **React** and **Astro**.
 
-> Mi filosofía: _el backend es el silencio que hace que todo lo demás suene bien: contratos claros, datos íntegros, latencia baja y cero sorpresas en producción._
+I care about clean code and clear contracts: **MVC**, **Clean Architecture**, **microservices** and **REST APIs** that are easy to consume. I'm currently open to **backend or full-stack roles** where I can contribute and keep growing.
 
 ---
 
-## 🛠️ Skills
+## 🚀 Selected work
 
-### 🎨 Frontend
+### Animated Profile README · Personal project
 
-| Tecnología | Cómo la uso | Superpoder |
-| :--- | :--- | :--- |
-| ⚛️ **React** | Componentes, estado, hooks y consumo de APIs. | Interfaces que escalan tan bien como el backend. |
-| 🌌 **Astro** | Sitios rápidos, content-driven e islas de interactividad. | Páginas que cargan volando y JavaScript solo donde hace falta. |
-| 🟡 **JavaScript** | Interactividad, validaciones y consumo de APIs. | Darle vida a la página sin perder el control. |
+Designed and hand-coded the animated header and skill map of this profile using **pure SVG and CSS keyframes**: terminal-style typewriter effect, orbital motion, glow effects and `prefers-reduced-motion` support, without external animation libraries.
 
-### ⚙️ Backend
-
-| Tecnología | Cómo la uso | Superpoder |
-| :--- | :--- | :--- |
-| ☕ **Java / Spring Boot** | Backend robusto, APIs REST, microservicios y lógica de negocio. | Escribo código que aguanta años de `production`. |
-| 🐘 **PHP** | Desarrollo web, scripts, APIs y base sólida para Laravel. | Del `<?php` al endpoint sin fricción. |
-| 🔴 **Laravel** | APIs REST, autenticación, Eloquent, colas y vistas Blade. | Del schema al endpoint en tiempo récord. |
-| 🟣 **C# / .NET** | Aplicaciones tipadas, servicios y arquitecturas orientadas a objetos. | Tipado fuerte + LINQ = claridad. |
-
-### 🗄️ Bases de datos
-
-| Tecnología | Cómo la uso | Superpoder |
-| :--- | :--- | :--- |
-| 🐬 **MySQL** | Modelado de datos, consultas, índices y migraciones. | Consultas rápidas y esquemas que no dan dolor de cabeza. |
-| 🐘 **PostgreSQL** | Consultas avanzadas e integridad referencial. | Cuando el problema crece, la BD crece contigo. |
-| 🪶 **SQLite** | Pruebas, prototipos y aplicaciones ligeras. | Base de datos lista en un archivo, sin configurar nada. |
-
-### 🚀 Herramientas
-
-| Tecnología | Cómo la uso | Superpoder |
-| :--- | :--- | :--- |
-| 🐳 **Docker** | Entornos reproducibles, imágenes ligeras, `docker compose` para todo. | _"Funciona en mi máquina"_ → funciona en todas. |
-| 🌿 **Git** | Ramas, merges, rebase, convenciones de commits y resolución de conflictos. | Historial legible incluso a las 3 a.m. |
-| ⚫ **GitHub** | Repos, Pull Requests, Issues, Actions y colaboración abierta. | De la idea a la revisión, en equipo. |
+**Stack:** SVG · CSS · GitHub Markdown  
+**Code:** [View repository](https://github.com/higiniogenaro7-cloud/higiniogenaro7-cloud)
 
 ---
 
-## 📊 Mapa de habilidades
+## 🛠️ Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Primary backend** | **Java · Spring Boot** |
+| Secondary backend | PHP · Laravel · C# / .NET |
+| Frontend | React · Astro · JavaScript |
+| Databases | MySQL · PostgreSQL · SQLite |
+| Architecture | MVC · Clean Architecture · Microservices · REST APIs |
+| DevOps & tools | Docker · Git · GitHub |
 
 <div align="center">
 
-<img src="assets/Mapa-Habilidades.svg" alt="Mapa animado de habilidades: frontend, backend, bases de datos y herramientas conectadas a un núcleo central" width="880" />
+<img src="assets/Mapa-Habilidades.svg" alt="Animated skill map with frontend, backend, databases and tools connected to a central node" width="880" />
 
 </div>
 
 ---
 
-## 🔁 Mi flujo de trabajo
+## 🔁 How I work
 
 ```bash
-git checkout -b feature/nueva-idea      # 1. Idea nueva, rama nueva
-# escribo código, pruebo, refino         # 2. Java / PHP / Laravel / C#
-docker compose up --build               # 3. Que funcione igual en todas partes
-git commit -m "feat: nueva idea"        # 4. Historia clara
-git push && gh pr create                # 5. A revisión en GitHub
+git checkout -b feature/new-idea          # 1. New idea, new branch
+# write code, test, refine               # 2. Java / PHP / Laravel / C#
+docker compose up --build                # 3. Same environment everywhere
+git commit -m "feat: new idea"           # 4. Clear history
+git push && gh pr create                 # 5. Ready for review
 ```
 
 ---
 
-## 🎯 Lo que me gusta hacer
+## 🌱 Beyond code
+
+> My philosophy: _the backend is the silence that makes everything else sound good: clear contracts, consistent data, low latency and zero surprises in production._
+
+- 🏗️ Applying **MVC**, **Clean Architecture** and **microservices** with judgment (no overengineering).
+- 🧱 Designing **APIs** that are clear and easy to consume.
+- 🧪 Refactoring until the code _breathes_.
+- 📦 Packaging applications with Docker so _"it works on my machine"_ never happens again.
+- 🤝 Collaborating on projects where the `README` matters as much as the code.
+- 📚 Learning something new in every commit.
+
+> **Fun fact:** if it compiles on the first try, I celebrate. If not, I run `git blame`... very lovingly. ☕
+
+---
+
+<div align="center">
+
+## 📫 Let's connect
+
+Open to **backend** and **full-stack** opportunities. The fastest way to reach me is **LinkedIn** or **email**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Higinio%20Calvo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/higinio-calvo-a7aab9307/)
+[![Email](https://img.shields.io/badge/Email-higiniogenaro7%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:higiniogenaro7@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-higiniogenaro7--cloud-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/higiniogenaro7-cloud)
+
+_Made with ☕, `git push` and a little creativity._
+
+</div>
+
+---
+
+<details>
+<summary>🇪🇸 Versión en español</summary>
+
+<br />
+
+## 👋 Quién soy
+
+Soy **Genaro Segura Calvo**, **desarrollador Full Stack enfocado en backend**, ubicado en **Heredia, Costa Rica (UTC-6)**. Mi stack principal es **Java / Spring Boot**; también trabajo con **PHP / Laravel** y **.NET / C#**, y en el frontend con **React** y **Astro**.
+
+Me importan el código limpio y los contratos claros: **MVC**, **Clean Architecture**, **microservicios** y **API REST** fáciles de consumir. Actualmente estoy abierto a **roles de backend o full stack** donde pueda aportar y seguir creciendo.
+
+## 🚀 Trabajo destacado
+
+### README de perfil animado · Proyecto personal
+
+Diseñé y programé a mano el header animado y el mapa de habilidades de este perfil usando **SVG puro y animaciones CSS**: efecto de escritura tipo terminal, movimiento orbital, efectos de brillo y soporte para `prefers-reduced-motion`, sin librerías externas de animación.
+
+**Stack:** SVG · CSS · GitHub Markdown  
+**Código:** [Ver repositorio](https://github.com/higiniogenaro7-cloud/higiniogenaro7-cloud)
+
+## 🛠️ Stack
+
+| Área | Tecnologías |
+| :--- | :--- |
+| **Backend principal** | **Java · Spring Boot** |
+| Backend secundario | PHP · Laravel · C# / .NET |
+| Frontend | React · Astro · JavaScript |
+| Bases de datos | MySQL · PostgreSQL · SQLite |
+| Arquitectura | MVC · Clean Architecture · Microservicios · API REST |
+| DevOps y herramientas | Docker · Git · GitHub |
+
+## 🔁 Mi flujo de trabajo
+
+```bash
+git checkout -b feature/nueva-idea        # 1. Idea nueva, rama nueva
+# escribo código, pruebo, refino          # 2. Java / PHP / Laravel / C#
+docker compose up --build                 # 3. Que funcione igual en todas partes
+git commit -m "feat: nueva idea"          # 4. Historia clara
+git push && gh pr create                  # 5. A revisión
+```
+
+## 🌱 Más allá del código
+
+> Mi filosofía: _el backend es el silencio que hace que todo lo demás suene bien: contratos claros, datos íntegros, latencia baja y cero sorpresas en producción._
 
 - 🏗️ Aplicar **MVC**, **Clean Architecture** y **microservicios** con criterio (sin sobreingeniería).
 - 🧱 Diseñar **APIs** claras y fáciles de consumir.
@@ -107,21 +146,14 @@ git push && gh pr create                # 5. A revisión en GitHub
 - 🤝 Colaborar en proyectos donde el `README` importa tanto como el código.
 - 📚 Aprender algo nuevo en cada commit (y compartirlo).
 
----
+> **Dato curioso:** si compila a la primera, lo celebro. Si no, hago `git blame`... con mucho cariño. ☕
 
-## ⚡ Dato curioso
+## 📫 Conectemos
 
-> Si compila a la primera, lo celebro. Si no, hago `git blame`... con mucho cariño. ☕
+Estoy abierto a oportunidades de **backend** y **full stack**. La forma más rápida de contactarme es **LinkedIn** o **email**.
 
----
+- [LinkedIn](https://www.linkedin.com/in/higinio-calvo-a7aab9307/)
+- [Email](mailto:higiniogenaro7@gmail.com)
+- [GitHub](https://github.com/higiniogenaro7-cloud)
 
-<div align="center">
-
-### 📫 Conectemos
-
-[![GitHub](https://img.shields.io/badge/GitHub-higiniogenaro7--cloud-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/higiniogenaro7-cloud)
-[![Email](https://img.shields.io/badge/Email-higiniogenaro7%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:higiniogenaro7@gmail.com)
-
-_Hecho con ☕, `git push` y un poco de creatividad._
-
-</div>
+</details>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260" role="img" aria-labelledby="profileTitle profileDesc">
-  <title id="profileTitle">Genaro Segura Calvo — Full Stack Developer</title>
-  <desc id="profileDesc">Terminal animada con el perfil de Genaro: nombre, rol, stack y estado, junto a un emblema con anillos orbitales.</desc>
+  <title id="profileTitle">Genaro Segura Calvo — Backend-Focused Full Stack Developer</title>
+  <desc id="profileDesc">Animated terminal profile for Genaro: name, role, stack and status, next to an emblem with orbital rings.</desc>
 
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -257,21 +257,21 @@
 
     <g class="line l2">
       <text x="44" y="130">
-        <tspan class="key">ROLE</tspan><tspan class="eq" x="118">=</tspan><tspan class="val" x="136">"Full Stack Developer"</tspan>
+        <tspan class="key">ROLE</tspan><tspan class="eq" x="118">=</tspan><tspan class="val" x="136">"Backend-Focused Full Stack Developer"</tspan>
       </text>
     </g>
 
     <g class="line l3">
       <text x="44" y="166">
-        <tspan class="key">STACK</tspan><tspan class="eq" x="118">=</tspan><tspan class="val" x="136">"PHP · Laravel · Java · .NET · React · Astro"</tspan>
+        <tspan class="key">STACK</tspan><tspan class="eq" x="118">=</tspan><tspan class="val" x="136">"Java · Spring Boot · PHP/Laravel · React"</tspan>
       </text>
     </g>
 
     <g class="line l4">
       <text x="44" y="202">
-        <tspan class="key">STATUS</tspan><tspan class="eq" x="118">=</tspan><tspan class="val-status" x="136">"Open to collaborate"</tspan>
+        <tspan class="key">STATUS</tspan><tspan class="eq" x="118">=</tspan><tspan class="val-status" x="136">"Open to work · Costa Rica"</tspan>
       </text>
-      <rect x="348" y="188" width="8" height="17" rx="1.5" fill="#38bdf8" class="caret" />
+      <rect x="400" y="188" width="8" height="17" rx="1.5" fill="#38bdf8" class="caret" />
     </g>
   </g>
 

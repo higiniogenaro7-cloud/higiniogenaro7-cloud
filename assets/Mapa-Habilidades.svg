@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-labelledby="skillMapTitle skillMapDesc">
-  <title id="skillMapTitle">Mapa de habilidades de Genaro Segura Calvo</title>
-  <desc id="skillMapDesc">Mapa animado en forma de constelación: un núcleo central conectado a cuatro dominios (frontend, backend, bases de datos y herramientas), con las tecnologías de cada dominio como nodos.</desc>
+  <title id="skillMapTitle">Genaro Segura Calvo — Skill map</title>
+  <desc id="skillMapDesc">Animated constellation-style skill map: a central core connected to four domains (frontend, backend, databases and tools), with each domain's technologies as nodes.</desc>
 
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -150,6 +150,16 @@
       stroke-opacity: 0.42;
     }
 
+    .chip-primary {
+      stroke-width: 1.6;
+      stroke-opacity: 0.95;
+      filter: url(#softGlow);
+    }
+
+    .node-primary {
+      fill: #fde68a;
+    }
+
     .dot { animation: blink 2.8s ease-in-out infinite; }
     .d1 { animation-delay: -0.3s; }
     .d2 { animation-delay: -0.7s; }
@@ -248,7 +258,7 @@
   <circle cx="62" cy="40" r="5.5" fill="#2d4a66" />
   <circle cx="80" cy="40" r="5.5" fill="#2d4a66" />
   <text x="104" y="45" class="chrome-title">skills.map</text>
-  <text x="856" y="45" text-anchor="end" class="meta">04 DOMINIOS · 13 TECNOLOGÍAS</text>
+  <text x="856" y="45" text-anchor="end" class="meta">04 DOMAINS · 13 TECHNOLOGIES</text>
 
   <!-- Grilla y luz de fondo -->
   <rect x="21" y="67" width="858" height="532" fill="url(#dotGrid)" opacity="0.45" />
@@ -363,12 +373,12 @@
     <g>
       <rect class="hub c-data" x="109" y="465" width="176" height="38" rx="19" />
       <circle class="dot d3" cx="133" cy="484" r="3" fill="#34d399" />
-      <text x="204" y="489" text-anchor="middle" class="cat-label">BASE DE DATOS</text>
+      <text x="204" y="489" text-anchor="middle" class="cat-label">DATABASES</text>
     </g>
     <g>
       <rect class="hub c-tools" x="615" y="465" width="176" height="38" rx="19" />
       <circle class="dot d4" cx="639" cy="484" r="3" fill="#a78bfa" />
-      <text x="710" y="489" text-anchor="middle" class="cat-label">HERRAMIENTAS</text>
+      <text x="710" y="489" text-anchor="middle" class="cat-label">TOOLS</text>
     </g>
   </g>
 
@@ -393,9 +403,9 @@
 
     <!-- Backend -->
     <g>
-      <rect class="chip c-back" x="469" y="85" width="174" height="30" rx="15" />
+      <rect class="chip c-back chip-primary" x="469" y="85" width="174" height="30" rx="15" />
       <circle class="dot d1" cx="482" cy="100" r="2.6" fill="#f59e0b" />
-      <text x="561" y="105" text-anchor="middle" class="node-label">Java / Spring Boot</text>
+      <text x="561" y="105" text-anchor="middle" class="node-label node-primary">Java / Spring Boot</text>
     </g>
     <g>
       <rect class="chip c-back" x="768" y="77" width="68" height="30" rx="15" />
