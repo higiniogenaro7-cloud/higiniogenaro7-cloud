@@ -47,8 +47,6 @@ Trabajo con **MVC**, **Clean Architecture**, **microservicios** y **API REST**; 
 | :--- | :--- | :--- |
 | ⚛️ **React** | Componentes, estado, hooks y consumo de APIs. | Interfaces que escalan tan bien como el backend. |
 | 🌌 **Astro** | Sitios rápidos, content-driven e islas de interactividad. | Páginas que cargan volando y JavaScript solo donde hace falta. |
-| 🟠 **HTML5** | Estructura semántica de interfaces y vistas. | Que el contenido tenga sentido antes del CSS. |
-| 🔵 **CSS3** | Layouts responsive, componentes y estilos limpios. | De `flex`/`grid` a una interfaz que respira. |
 | 🟡 **JavaScript** | Interactividad, validaciones y consumo de APIs. | Darle vida a la página sin perder el control. |
 
 ### ⚙️ Backend
@@ -80,30 +78,11 @@ Trabajo con **MVC**, **Clean Architecture**, **microservicios** y **API REST**; 
 
 ## 📊 Mapa de habilidades
 
-```text
-FRONTEND
-React       ██████████████████░░░░  80%
-Astro       ███████████████░░░░░░░  70%
-HTML5       ███████████████████░░░  85%
-CSS3        ██████████████████░░░░  80%
-JavaScript  ██████████████████░░░░  80%
+<div align="center">
 
-BACKEND
-Java / Spring Boot ████████████████████░░  90%
-PHP         ██████████████████░░░░  80%
-Laravel     ███████████████████░░░  85%
-C# / .NET   ██████████████████░░░░  80%
+<img src="assets/Mapa-Habilidades.svg" alt="Mapa animado de habilidades: frontend, backend, bases de datos y herramientas conectadas a un núcleo central" width="880" />
 
-BASE DE DATOS
-MySQL       ███████████████████░░░  85%
-PostgreSQL  █████████████████░░░░░  78%
-SQLite      ████████████████░░░░░░  75%
-
-HERRAMIENTAS
-Docker      █████████████████░░░░░  78%
-Git         ███████████████████░░░  88%
-GitHub      ███████████████████░░░  88%
-```
+</div>
 
 ---
 
