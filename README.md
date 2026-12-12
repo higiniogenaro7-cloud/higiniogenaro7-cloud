@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/Perfil-Github.svg" alt="Perfil de Genaro Segura Calvo — NOMBRE / ARCH / TECH" width="820" />
+<img src="assets/Perfil-Github.svg" alt="Perfil de Genaro Segura Calvo — terminal animada con nombre, rol, stack y estado" width="820" />
 
 
 ### _"Construyo sistemas que compilan, escalan y cuentan una historia."_
